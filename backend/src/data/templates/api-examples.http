@@ -1,0 +1,190 @@
+### Elevator Design Software API Examples
+### Use with REST Client extension in VS Code
+
+@baseUrl = http://localhost:3001/api
+@contentType = application/json
+
+### Health Check
+GET http://localhost:3001/health
+
+### Traffic Analysis - Small Office
+POST {{baseUrl}}/traffic/analyze
+Content-Type: {{contentType}}
+
+{
+  "buildingParams": {
+    "buildingType": "office",
+    "numberOfFloors": 5,
+    "interfloorDistance": 12,
+    "buildingPopulation": 200
+  },
+  "elevatorParams": {
+    "ratedSpeed": 200,
+    "carCapacity": 13,
+    "doorType": "center-opening",
+    "doorWidth": 42,
+    "numberOfElevators": 2
+  },
+  "trafficPattern": "up-peak"
+}
+
+### Traffic Analysis - Mid-Rise Office
+POST {{baseUrl}}/traffic/analyze
+Content-Type: {{contentType}}
+
+{
+  "buildingParams": {
+    "buildingType": "office",
+    "numberOfFloors": 10,
+    "interfloorDistance": 12,
+    "buildingPopulation": 500
+  },
+  "elevatorParams": {
+    "ratedSpeed": 350,
+    "carCapacity": 17,
+    "doorType": "center-opening",
+    "doorWidth": 48,
+    "numberOfElevators": 3
+  },
+  "trafficPattern": "up-peak"
+}
+
+### Traffic Optimization
+POST {{baseUrl}}/traffic/optimize
+Content-Type: {{contentType}}
+
+{
+  "buildingParams": {
+    "buildingType": "office",
+    "numberOfFloors": 10,
+    "interfloorDistance": 12,
+    "buildingPopulation": 500
+  },
+  "trafficPattern": "up-peak"
+}
+
+### Get All Products
+GET {{baseUrl}}/products
+
+### Search Products
+POST {{baseUrl}}/products/search
+Content-Type: {{contentType}}
+
+{
+  "buildingType": "office",
+  "numberOfFloors": 10,
+  "requiredCapacity": 17,
+  "requiredSpeed": 350
+}
+
+### Compare Products
+POST {{baseUrl}}/products/compare
+Content-Type: {{contentType}}
+
+{
+  "productIds": ["otis-gen3", "kone-monospace-500"]
+}
+
+### Check Compliance
+POST {{baseUrl}}/compliance/check
+Content-Type: {{contentType}}
+
+{
+  "elevatorParams": {
+    "carWidth": 68,
+    "carDepth": 51,
+    "doorWidth": 36,
+    "doorType": "center-opening"
+  },
+  "buildingParams": {
+    "buildingType": "office"
+  }
+}
+
+### Get All Designs
+GET {{baseUrl}}/designs
+
+### Create Design
+POST {{baseUrl}}/designs
+Content-Type: {{contentType}}
+
+{
+  "name": "Office Building Design",
+  "buildingParams": {
+    "buildingType": "office",
+    "numberOfFloors": 10,
+    "interfloorDistance": 12,
+    "buildingPopulation": 500
+  },
+  "elevatorParams": {
+    "ratedSpeed": 350,
+    "carCapacity": 17,
+    "doorType": "center-opening",
+    "doorWidth": 48,
+    "numberOfElevators": 3
+  }
+}
+
+### Get Design by ID
+GET {{baseUrl}}/designs/1
+
+### Update Design
+PUT {{baseUrl}}/designs/1
+Content-Type: {{contentType}}
+
+{
+  "name": "Updated Office Building Design",
+  "buildingParams": {
+    "buildingType": "office",
+    "numberOfFloors": 10,
+    "interfloorDistance": 12,
+    "buildingPopulation": 600
+  }
+}
+
+### Delete Design
+DELETE {{baseUrl}}/designs/1
+
+### Generate Report
+POST {{baseUrl}}/reports/generate
+Content-Type: {{contentType}}
+
+{
+  "designId": "1",
+  "format": "pdf"
+}
+
+### Export BIM
+POST {{baseUrl}}/bim/export
+Content-Type: {{contentType}}
+
+{
+  "designId": "1",
+  "format": "ifc"
+}
+
+### Validate Design
+POST {{baseUrl}}/validation/validate
+Content-Type: {{contentType}}
+
+{
+  "buildingParams": {
+    "buildingType": "office",
+    "numberOfFloors": 10,
+    "interfloorDistance": 12,
+    "buildingPopulation": 500
+  },
+  "elevatorParams": {
+    "ratedSpeed": 350,
+    "carCapacity": 17,
+    "doorType": "center-opening",
+    "doorWidth": 48
+  }
+}
+
+### Get Example Buildings
+GET {{baseUrl}}/examples/buildings
+
+### Run Validation Tests (Development Only)
+GET {{baseUrl}}/test/validation
+

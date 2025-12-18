@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Lever Pioneer Elevators - 30+ years of expertise in installation, operation, and maintenance of electric and hydraulic elevators in Riyadh, Jeddah, and throughout Egypt.">
+  <meta name="keywords"
+    content="elevator installation, elevator maintenance, hydraulic elevators, electric elevators, Lever Pioneer, Riyadh, Jeddah, Egypt">
+  <meta name="author" content="Lever Pioneer Elevators">
+
+  <title data-i18n="nav-internal">Internal Portal Login | Lever Pioneer Elevators</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect fill='%23f59e0b' rx='10' width='100' height='100'/%3E%3Ctext x='50' y='65' font-size='50' text-anchor='middle' fill='white'%3E🏗️%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="logo">
+        <div class="logo-icon">🏗️</div>
+        <span>Lever<span class="text-gradient">Pioneer</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#services" data-i18n="nav-services">خدماتنا</a></li>
+        <li><a href="#projects" data-i18n="nav-projects">مشاريعنا</a></li>
+        <li><a href="#about" data-i18n="nav-about">من نحن</a></li>
+        <li><a href="#contact" data-i18n="nav-contact">اتصل بنا</a></li>
+      </ul>
+
+      <div class="nav-cta">
+        <button id="langSwitcher" class="btn btn-outline lang-btn" data-i18n="lang-switch">English</button>
+        <a href="#contact" class="btn btn-outline" data-i18n="nav-quote">اطلب سعر</a>
+        <a href="admin/login.html" class="btn btn-primary" data-i18n="nav-internal">البوابة الداخلية</a>
+      </div>
+
+      <button class="mobile-menu-btn" aria-label="Menu">☰</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text fade-in">
+          <div class="hero-badge" data-i18n="hero-badge">أكثر من 30 عاماً من التميز في حلول المصاعد</div>
+          <h1>
+            <span data-i18n="hero-title-1">خدمات مصاعد</span>
+            <span class="text-gradient" data-i18n="hero-title-2">احترافية وجودة</span>
+          </h1>
+          <p class="hero-description" data-i18n="hero-desc">
+            تركيب وتشغيل وصيانة احترافية للمصاعد الكهربائية والهيدروليكية.
+            خبرة موثوقة في الرياض وجدة وجميع أنحاء مصر.
+          </p>
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary btn-large">
+              <span data-i18n="hero-cta-quote">احصل على عرض سعر</span>
+              <span>→</span>
+            </a>
+            <a href="#services" class="btn btn-outline btn-large" data-i18n="hero-cta-services">
+              خدماتنا
+            </a>
+          </div>
+          <div class="hero-stats stagger-children">
+            <div class="stat-item">
+              <div class="stat-number">30+</div>
+              <div class="stat-label" data-i18n="stat-years">عاماً من الخبرة</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">1000+</div>
+              <div class="stat-label" data-i18n="stat-projects">مشروعاً منجزاً</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">3+</div>
+              <div class="stat-label" data-i18n="stat-offices">مكاتب رئيسية</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual slide-right">
+          <div class="hero-image-container">
+            <img src="assets/images/hero.png" alt="Lever Pioneer Luxury Elevator Lobby Riyadh" class="hero-image">
+          </div>
+
+          <!-- Floating Cards -->
+          <div class="floating-card top-right">
+            <div class="floating-icon green">✓</div>
+            <div class="floating-text">
+              <strong>Electric & Hydraulic</strong>
+              <span>Full service support</span>
+            </div>
+          </div>
+
+          <div class="floating-card bottom-left">
+            <div class="floating-icon blue">🛠️</div>
+            <div class="floating-text">
+              <strong>24/7 Support</strong>
+              <span>Maintenance & Repairs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="features section" id="services">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-badge" data-i18n="services-badge">خدماتنا</span>
+        <h2 data-i18n="services-title">حلول مصاعد <span class="text-gradient">شاملة</span></h2>
+        <p data-i18n="services-desc">خدمات تركيب احترافية وصيانة موثوقة لجميع أنواع المباني في المنطقة.</p>
+      </div>
+
+      <div class="features-grid stagger-children">
+        <div class="feature-card">
+          <div class="feature-icon orange">🏗️</div>
+          <h4 data-i18n="service-1-title">تركيب احترافي</h4>
+          <p data-i18n="service-1-desc">أحدث تقنيات تركيب المصاعد الكهربائية والهيدروليكية المصممة لتناسب متطلبات مبناك.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon blue">⚙️</div>
+          <h4 data-i18n="service-2-title">تشغيل الأنظمة</h4>
+          <p data-i18n="service-2-desc">ضمان تشغيل المصاعد بسلاسة وكفاءة مع أنظمة تحكم متطورة وميزات أمان عالية.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon green">🛠️</div>
+          <h4 data-i18n="service-3-title">صيانة خبيرة</h4>
+          <p data-i18n="service-3-desc">برامج صيانة وقائية وخدمات إصلاح على مدار الساعة للحفاظ على سلامة مصاعدك.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon purple">📐</div>
+          <h4 data-i18n="service-4-title">هندسة مخصصة</h4>
+          <p data-i18n="service-4-desc">تصاميم مصاعد مخصصة للتحديات المعمارية الفريدة واحتياجات حركة الركاب المحددة.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon pink">🏢</div>
+          <h4 data-i18n="service-5-title">تحديث المصاعد</h4>
+          <p data-i18n="service-5-desc">تحديث أنظمة المصاعد القديمة بتقنيات حديثة لتحسين الكفاءة والأمان والمظهر
+            الجمالي.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon cyan">🛡️</div>
+          <h4 data-i18n="service-6-title">فحوصات السلامة</h4>
+          <p data-i18n="service-6-desc">تدقيق صارم للسلامة وشهادات امتثال للمعايير الدولية والمحلية.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics Section -->
+  <section class="stats-section section" id="about">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-badge" data-i18n="about-badge">حول ليفير بيونير</span>
+        <h2 data-i18n="about-title">عقود من <span class="text-gradient">التميز التشغيلي</span></h2>
+        <p data-i18n="about-desc">مع أكثر من 30 عاماً من الخبرة، نقدم حلول مصاعد رائدة في المملكة العربية السعودية ومصر.
+        </p>
+      </div>
+
+      <div class="stats-grid stagger-children">
+        <div class="stats-card">
+          <div class="stats-icon">📅</div>
+          <div class="stats-number" data-target="30">0</div>
+          <div class="stats-label" data-i18n="stat-exp">سنوات الخبرة</div>
+        </div>
+
+        <div class="stats-card">
+          <div class="stats-icon">🏙️</div>
+          <div class="stats-number" data-target="3">0</div>
+          <div class="stats-label" data-i18n="stat-hubs">مراكز إقليمية</div>
+        </div>
+
+        <div class="stats-card">
+          <div class="stats-icon">👷</div>
+          <div class="stats-number" data-target="150">0</div>
+          <div class="stats-label" data-i18n="stat-eng">مهندس خبير</div>
+        </div>
+
+        <div class="stats-card">
+          <div class="stats-icon">🤝</div>
+          <div class="stats-number" data-target="500">0</div>
+          <div class="stats-label" data-i18n="stat-clients">عميل موثوق</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Gallery Section -->
+  <section class="screenshots section" id="projects">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-badge" data-i18n="projects-badge">مشاريعنا</span>
+        <h2 data-i18n="projects-title">سجل <span class="text-gradient">حافل بالنجاح</span></h2>
+        <p data-i18n="projects-desc">عرض لتركيباتنا المتميزة في كبرى المباني التجارية والسكنية.</p>
+      </div>
+    </div>
+
+    <div class="screenshots-carousel">
+      <div class="screenshot-item">
+        <img src="assets/images/installation.png" alt="Professional Elevator Installation">
+      </div>
+      <div class="screenshot-item">
+        <img src="assets/images/maintenance.png" alt="Expert Maintenance and Support">
+      </div>
+      <div class="screenshot-item">
+        <img src="assets/images/interior.png" alt="Premium Elevator Interior Design">
+      </div>
+      <div class="screenshot-item">
+        <img src="assets/images/office.png" alt="Our Regional Presence in Cairo">
+      </div>
+      <div class="screenshot-item">
+        <img src="assets/images/hero.png" alt="Luxury Elevator Lobby Projects">
+      </div>
+      <!-- Duplicate for infinite scroll -->
+      <div class="screenshot-item">
+        <img src="assets/images/installation.png" alt="Professional Elevator Installation">
+      </div>
+      <div class="screenshot-item">
+        <img src="assets/images/maintenance.png" alt="Expert Maintenance and Support">
+      </div>
+      <div class="screenshot-item">
+        <img src="assets/images/interior.png" alt="Premium Elevator Interior Design">
+      </div>
+      <div class="screenshot-item">
+        <img src="assets/images/office.png" alt="Our Regional Presence in Cairo">
+      </div>
+      <div class="screenshot-item">
+        <img src="assets/images/hero.png" alt="Luxury Elevator Lobby Projects">
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section section">
+    <div class="container">
+      <div class="cta-content fade-in">
+        <h2 data-i18n="cta-title">ارتقِ بأداء <span class="text-gradient">مبناك</span></h2>
+        <p data-i18n="cta-desc">خدمات تركيب وصيانة خبيرة للمصاعد الكهربائية والهيدروليكية. اتصل بنا اليوم للاستشارة.</p>
+        <div class="cta-buttons">
+          <a href="#contact" class="btn btn-primary btn-large">
+            <span data-i18n="cta-start">ابدأ الآن</span>
+            <span>→</span>
+          </a>
+          <a href="#services" class="btn btn-outline btn-large" data-i18n="cta-view-services">
+            عرض الخدمات
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-badge" data-i18n="contact-badge">اتصل بنا</span>
+        <h2 data-i18n="contact-title">تواصل <span class="text-gradient">معنا</span></h2>
+        <p data-i18n="contact-desc">استشارات خبيرة لاحتياجات مصاعدك. فرقنا في الرياض وجدة ومصر مستعدة للمساعدة.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info slide-left">
+          <h3 data-i18n="contact-info-title">لنناقش طلبك</h3>
+          <p data-i18n="contact-info-desc">سواء كنت بحاجة لتركيب جديد أو صيانة احترافية، فريقنا مستعد لمساعدتك في جميع
+            أنحاء المنطقة.</p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">📧</div>
+              <div class="contact-item-text">
+                <strong data-i18n="contact-email">بريدنا الإلكتروني</strong>
+                <span>info@leverpioneer.com</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div class="contact-item-text">
+                <strong data-i18n="contact-call">اتصل بنا</strong>
+                <span>+20 123 456 7890</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div class="contact-item-text">
+                <strong data-i18n="contact-riyadh">مكتب الرياض</strong>
+                <span data-i18n="contact-riyadh-loc">الرياض، المملكة العربية السعودية</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div class="contact-item-text">
+                <strong data-i18n="contact-jeddah">مكتب جدة</strong>
+                <span data-i18n="contact-jeddah-loc">جدة، المملكة العربية السعودية</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div class="contact-item-text">
+                <strong data-i18n="contact-egypt">مكتب مصر</strong>
+                <span data-i18n="contact-egypt-loc">القاهرة، مصر</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form slide-right" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName" data-i18n="label-fname">الاسم الأول</label>
+              <input type="text" id="firstName" name="firstName" placeholder="John" required>
+            </div>
+            <div class="form-group">
+              <label for="lastName" data-i18n="label-lname">الاسم الأخير</label>
+              <input type="text" id="lastName" name="lastName" placeholder="Doe" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email" data-i18n="label-email">البريد الإلكتروني</label>
+            <input type="email" id="email" name="email" placeholder="john@company.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="company" data-i18n="label-company">اسم الشركة</label>
+            <input type="text" id="company" name="company" placeholder="Your Company">
+          </div>
+
+          <div class="form-group">
+            <label for="message" data-i18n="label-message">الرسالة</label>
+            <textarea id="message" name="message" placeholder="Tell us about your project or maintenance needs..."
+              data-i18n="placeholder-message" data-i18n-attr="placeholder" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-large" style="width: 100%;">
+            <span data-i18n="btn-send">إرسال الرسالة</span>
+            <span>→</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <div class="logo-icon">🏗️</div>
+            <span>Lever<span class="text-gradient">Pioneer</span></span>
+          </a>
+          <p data-i18n="footer-desc">تركيب وتشغيل وصيانة احترافية للمصاعد الكهربائية والهيدروليكية. أكثر من 30 عاماً من
+            التميز في الرياض وجدة ومصر.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+            <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="social-link" aria-label="YouTube">📺</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h5 data-i18n="footer-services">الخدمات</h5>
+          <ul class="footer-links">
+            <li><a href="#services" data-i18n="footer-install">التركيب</a></li>
+            <li><a href="#services" data-i18n="footer-op">التشغيل</a></li>
+            <li><a href="#services" data-i18n="footer-maint">الصيانة</a></li>
+            <li><a href="#projects" data-i18n="footer-proj">مشاريعنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h5 data-i18n="footer-company">الشركة</h5>
+          <ul class="footer-links">
+            <li><a href="#about" data-i18n="footer-about">من نحن</a></li>
+            <li><a href="#" data-i18n="footer-careers">الوظائف</a></li>
+            <li><a href="#contact" data-i18n="footer-contact">اتصل بنا</a></li>
+            <li><a href="#" data-i18n="footer-partners">الشركاء</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h5 data-i18n="footer-resources">المصادر</h5>
+          <ul class="footer-links">
+            <li><a href="#" data-i18n="footer-docs">وثائق</a></li>
+            <li><a href="#" data-i18n="footer-api">مرجع API</a></li>
+            <li><a href="#" data-i18n="footer-support">الدعم</a></li>
+            <li><a href="#" data-i18n="footer-blog">المدونة</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footer-copy">© 2024 ليفير بيونير للمصاعد. جميع الحقوق محفوظة.</p>
+        <a href="admin/login.html" class="admin-link" data-i18n="footer-internal">البوابة الداخلية</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="scripts/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,27 @@
+FROM node:18-alpine
+
+WORKDIR /app
+
+# Copy package files
+COPY package*.json ./
+COPY backend/package*.json ./backend/
+COPY shared/package*.json ./shared/
+
+# Install dependencies
+RUN npm install
+RUN cd backend && npm install
+RUN cd ../shared && npm install && npm run build
+
+# Copy source code
+COPY . .
+
+# Build
+RUN cd shared && npm run build
+RUN cd ../backend && npm run build
+
+# Expose port
+EXPOSE 3001
+
+# Start server
+CMD ["node", "backend/dist/index.js"]
+

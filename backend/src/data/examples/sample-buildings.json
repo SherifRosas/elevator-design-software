@@ -1,0 +1,53 @@
+{
+  "buildings": [
+    {
+      "name": "Small Office Building",
+      "type": "office",
+      "floors": 5,
+      "population": 200,
+      "interfloorDistance": 12,
+      "description": "Typical small office building"
+    },
+    {
+      "name": "Mid-Rise Office Tower",
+      "type": "office",
+      "floors": 15,
+      "population": 1500,
+      "interfloorDistance": 12,
+      "description": "Medium-sized office tower"
+    },
+    {
+      "name": "Residential Apartment",
+      "type": "residential",
+      "floors": 8,
+      "population": 120,
+      "interfloorDistance": 10,
+      "description": "Residential apartment building"
+    },
+    {
+      "name": "Hotel",
+      "type": "hotel",
+      "floors": 12,
+      "population": 300,
+      "interfloorDistance": 11,
+      "description": "Standard hotel building"
+    },
+    {
+      "name": "Hospital",
+      "type": "hospital",
+      "floors": 6,
+      "population": 500,
+      "interfloorDistance": 14,
+      "description": "Hospital with bed transport requirements"
+    },
+    {
+      "name": "Shopping Center",
+      "type": "shopping-center",
+      "floors": 4,
+      "population": 2000,
+      "interfloorDistance": 15,
+      "description": "Multi-level shopping center"
+    }
+  ]
+}
+

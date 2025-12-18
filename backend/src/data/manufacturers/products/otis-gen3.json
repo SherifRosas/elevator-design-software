@@ -1,0 +1,142 @@
+{
+  "id": "otis-gen3",
+  "manufacturerId": "otis",
+  "series": "Gen3",
+  "modelName": "Gen3 Machine-Room-Less Elevator",
+  "type": "mrl",
+  "brochureUrl": "https://www.otis.com/documents/256045/365329516/Otis-Gen3-Hoistway-Design-Brochure.pdf",
+  "brochureVersion": "2022",
+  "dimensions": {
+    "hoistway": {
+      "width": {
+        "min": 60,
+        "max": 120,
+        "unit": "inches",
+        "notes": "Varies by capacity and door type"
+      },
+      "depth": {
+        "min": 60,
+        "max": 96,
+        "unit": "inches",
+        "notes": "Varies by capacity and door type"
+      }
+    },
+    "car": {
+      "width": {
+        "min": 48,
+        "max": 96,
+        "unit": "inches"
+      },
+      "depth": {
+        "min": 48,
+        "max": 84,
+        "unit": "inches"
+      }
+    },
+    "door": {
+      "width": [36, 42, 48],
+      "height": 84,
+      "types": ["single-slide", "center-opening", "two-speed"]
+    },
+    "pit": {
+      "depth": {
+        "min": 60,
+        "max": 72,
+        "unit": "inches",
+        "notes": "Varies by speed and capacity"
+      }
+    },
+    "overhead": {
+      "clearance": {
+        "min": 120,
+        "max": 180,
+        "unit": "inches",
+        "notes": "Varies by speed"
+      },
+      "bySpeed": {
+        "100": 120,
+        "150": 132,
+        "200": 144,
+        "350": 156,
+        "500": 168
+      }
+    }
+  },
+  "performance": {
+    "capacity": {
+      "min": 2000,
+      "max": 5000,
+      "unit": "lbs",
+      "passengerEquivalents": [8, 10, 13, 17, 21, 25]
+    },
+    "speed": {
+      "min": 100,
+      "max": 500,
+      "unit": "fpm",
+      "options": [100, 150, 200, 350, 500]
+    },
+    "travel": {
+      "maxHeight": 250,
+      "unit": "feet",
+      "maxStops": 25
+    }
+  },
+  "technical": {
+    "driveSystem": "Gearless machine",
+    "suspensionMedia": "steel-rope",
+    "controlSystem": "Otis CompassPlus",
+    "motorType": "Permanent magnet synchronous",
+    "regenerativeDrive": true,
+    "energyEfficiency": "A"
+  },
+  "features": {
+    "standard": [
+      "Regenerative drive",
+      "LED lighting",
+      "CompassPlus destination dispatch (optional)",
+      "Emergency battery lowering",
+      "Fire service operation"
+    ],
+    "optional": [
+      "Destination dispatch",
+      "VIP service",
+      "Access control integration",
+      "Custom cab finishes"
+    ],
+    "safety": [
+      "Overspeed governor",
+      "Safety gear",
+      "Emergency communication",
+      "Fire-rated doors",
+      "Seismic compliance"
+    ],
+    "accessibility": {
+      "adaCompliant": true,
+      "features": [
+        "ADA compliant dimensions",
+        "Braille buttons",
+        "Audible and visual indicators",
+        "Emergency communication system"
+      ]
+    }
+  },
+  "compliance": {
+    "standards": ["ASME A17.1", "CSA B44"],
+    "seismic": true,
+    "fireRated": true
+  },
+  "applications": {
+    "buildingTypes": ["office", "residential", "hotel", "mixed-use"],
+    "heightRange": {
+      "min": 2,
+      "max": 25
+    },
+    "suitableFor": [
+      "Low to mid-rise buildings",
+      "Buildings requiring space efficiency",
+      "Modernization projects"
+    ]
+  }
+}
+
+

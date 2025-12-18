@@ -1,0 +1,58 @@
+{
+  "dimensions": {
+    "minimumDoorWidth": 36,
+    "minimumCarDepth": 51,
+    "minimumCarWidth": 68,
+    "minimumCarWidthCenterDoor": 80,
+    "unit": "inches"
+  },
+  "controls": {
+    "buttonHeight": 42,
+    "buttonDiameter": 0.75,
+    "buttonIllumination": "always-on",
+    "unit": "inches"
+  },
+  "doors": {
+    "openTime": 3,
+    "reopening": "automatic",
+    "selfLeveling": true,
+    "unit": "seconds"
+  },
+  "communication": {
+    "hallLanterns": {
+      "visual": true,
+      "audible": true,
+      "signals": {
+        "up": 1,
+        "down": 2
+      }
+    },
+    "emergencyCommunication": {
+      "twoWay": true,
+      "tactile": true,
+      "visual": true,
+      "accessible": true
+    }
+  },
+  "floor": {
+    "stable": true,
+    "firm": true,
+    "slipResistant": true,
+    "carpetAttachment": "firmly-attached"
+  },
+  "handrails": {
+    "height": 30,
+    "unit": "inches"
+  },
+  "braille": {
+    "entranceJams": true,
+    "hallStations": true
+  },
+  "references": {
+    "adaStandard": "ADA 409.3",
+    "source": "Stanley Elevator ADA Guide",
+    "upCodes": "https://up.codes/viewer/ada/chapter/4/accessible-routes#409.3"
+  }
+}
+
+

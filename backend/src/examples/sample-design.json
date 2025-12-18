@@ -1,0 +1,43 @@
+{
+  "name": "Sample Office Building Elevator",
+  "buildingParameters": {
+    "buildingType": "office",
+    "numberOfFloors": 10,
+    "interfloorDistance": 12,
+    "buildingPopulation": 500,
+    "effectivePopulation": 425,
+    "peakPeriodDuration": 5,
+    "trafficPattern": "up-peak",
+    "arrivalRate": 15
+  },
+  "selectedModel": {
+    "id": "otis-gen3",
+    "manufacturerId": "otis",
+    "series": "Gen3",
+    "type": "mrl"
+  },
+  "trafficAnalysis": {
+    "roundTripTime": 120.5,
+    "averagePassengersPerTrip": 10.2,
+    "averageStops": 7.5,
+    "highestReversalFloor": 8.2,
+    "handlingCapacity": 50.8,
+    "interval": 60.25,
+    "numberOfElevatorsRequired": 2,
+    "waitingTime": 39.2,
+    "qualityOfService": "good"
+  },
+  "compliance": {
+    "ada": {
+      "compliant": true,
+      "violations": [],
+      "recommendations": []
+    },
+    "safety": {
+      "compliant": true,
+      "violations": [],
+      "recommendations": []
+    }
+  }
+}
+

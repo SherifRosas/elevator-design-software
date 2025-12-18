@@ -1,0 +1,139 @@
+{
+  "id": "tk-evolution-200",
+  "manufacturerId": "tk-elevator",
+  "series": "Evolution 200",
+  "modelName": "TK Elevator Evolution 200",
+  "type": "mrl",
+  "brochureUrl": "https://www.tkelevator.com/media/usa_canada/downloads_1/tk_elevator_evolution_200_product_brochure.pdf",
+  "brochureVersion": "2022",
+  "dimensions": {
+    "hoistway": {
+      "width": {
+        "min": 60,
+        "max": 120,
+        "unit": "inches",
+        "notes": "Varies by capacity and door type"
+      },
+      "depth": {
+        "min": 60,
+        "max": 96,
+        "unit": "inches",
+        "notes": "Varies by capacity and door type"
+      }
+    },
+    "car": {
+      "width": {
+        "min": 48,
+        "max": 96,
+        "unit": "inches"
+      },
+      "depth": {
+        "min": 48,
+        "max": 84,
+        "unit": "inches"
+      }
+    },
+    "door": {
+      "width": [36, 42, 48],
+      "height": 84,
+      "types": ["single-slide", "center-opening", "two-speed"]
+    },
+    "pit": {
+      "depth": {
+        "min": 60,
+        "max": 72,
+        "unit": "inches",
+        "notes": "Varies by speed and capacity"
+      }
+    },
+    "overhead": {
+      "clearance": {
+        "min": 120,
+        "max": 180,
+        "unit": "inches",
+        "notes": "Varies by speed"
+      },
+      "bySpeed": {
+        "100": 120,
+        "150": 132,
+        "200": 144
+      }
+    }
+  },
+  "performance": {
+    "capacity": {
+      "min": 2000,
+      "max": 4000,
+      "unit": "lbs",
+      "passengerEquivalents": [8, 10, 13, 17, 21]
+    },
+    "speed": {
+      "min": 100,
+      "max": 200,
+      "unit": "fpm",
+      "options": [100, 150, 200]
+    },
+    "travel": {
+      "maxHeight": 150,
+      "unit": "feet",
+      "maxStops": 15
+    }
+  },
+  "technical": {
+    "driveSystem": "Belt drive system",
+    "suspensionMedia": "coated-belt",
+    "controlSystem": "TK Elevator control system",
+    "motorType": "Permanent magnet synchronous",
+    "regenerativeDrive": true,
+    "energyEfficiency": "A"
+  },
+  "features": {
+    "standard": [
+      "Regenerative drive",
+      "LED lighting",
+      "Emergency battery lowering",
+      "Fire service operation",
+      "Multi-beam door sensors"
+    ],
+    "optional": [
+      "Destination dispatch",
+      "VIP service",
+      "Access control integration",
+      "Custom cab finishes"
+    ],
+    "safety": [
+      "Overspeed governor",
+      "Safety gear",
+      "Emergency communication",
+      "Fire-rated doors",
+      "Seismic compliance"
+    ],
+    "accessibility": {
+      "adaCompliant": true,
+      "features": [
+        "ADA compliant dimensions",
+        "Braille buttons",
+        "Audible and visual indicators",
+        "Emergency communication system"
+      ]
+    }
+  },
+  "compliance": {
+    "standards": ["ASME A17.1", "CSA B44"],
+    "seismic": true,
+    "fireRated": true
+  },
+  "applications": {
+    "buildingTypes": ["office", "residential", "hotel", "mixed-use"],
+    "heightRange": {
+      "min": 2,
+      "max": 15
+    },
+    "suitableFor": [
+      "Low to mid-rise buildings",
+      "Buildings requiring space efficiency",
+      "Modernization projects"
+    ]
+  }
+}
+

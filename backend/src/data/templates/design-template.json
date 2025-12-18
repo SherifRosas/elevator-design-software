@@ -1,0 +1,55 @@
+{
+  "name": "Design Template",
+  "description": "Template for creating new elevator designs",
+  "version": "1.0.0",
+  "buildingParams": {
+    "buildingType": "office",
+    "numberOfFloors": 10,
+    "interfloorDistance": 12,
+    "buildingPopulation": 500,
+    "trafficPattern": "up-peak",
+    "arrivalRate": 15
+  },
+  "elevatorParams": {
+    "elevatorType": "mrl",
+    "ratedSpeed": 350,
+    "carCapacity": 17,
+    "doorType": "center-opening",
+    "doorWidth": 48,
+    "numberOfElevators": 3
+  },
+  "trafficAnalysis": {
+    "roundTripTime": 180,
+    "handlingCapacity": 12.5,
+    "interval": 60,
+    "waitingTime": 39,
+    "qualityOfService": "good"
+  },
+  "selectedProduct": {
+    "id": "otis-gen3",
+    "manufacturer": "Otis",
+    "model": "Gen3"
+  },
+  "compliance": {
+    "adaCompliant": true,
+    "asmeCompliant": true,
+    "violations": [],
+    "recommendations": []
+  },
+  "aesthetics": {
+    "interiorMaterials": {
+      "walls": "stainless-steel",
+      "ceiling": "white-laminate",
+      "floor": "vinyl"
+    },
+    "lighting": {
+      "type": "led",
+      "colorTemperature": "neutral",
+      "intensity": "standard"
+    }
+  },
+  "notes": "Add any project-specific notes here",
+  "createdAt": "2024-01-01T00:00:00.000Z",
+  "updatedAt": "2024-01-01T00:00:00.000Z"
+}
+

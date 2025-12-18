@@ -1,0 +1,43 @@
+[
+  {
+    "id": "kone",
+    "name": "KONE",
+    "website": "https://www.kone.us",
+    "brochureLibraryUrl": "https://www.kone.us/tools-downloads/brochure-library",
+    "planningToolsUrl": "https://www.kone.us/tools-downloads/elevator-escalator-planning-tools",
+    "bimToolsUrl": "https://www.kone.com/en/design/bim-objects/"
+  },
+  {
+    "id": "otis",
+    "name": "Otis",
+    "website": "https://www.otis.com",
+    "brochureLibraryUrl": "https://www.otis.com/en/us/products-services/elevators",
+    "bimToolsUrl": "https://bimcreate.otis.com"
+  },
+  {
+    "id": "schindler",
+    "name": "Schindler",
+    "website": "https://www.schindler.com",
+    "brochureLibraryUrl": "https://www.schindler.com/en/tools-resources/download-library.html"
+  },
+  {
+    "id": "tk-elevator",
+    "name": "TK Elevator (Thyssenkrupp)",
+    "website": "https://www.tkelevator.com",
+    "brochureLibraryUrl": "https://www.tkelevator.com"
+  },
+  {
+    "id": "mitsubishi",
+    "name": "Mitsubishi Electric",
+    "website": "https://www.mitsubishielevator.com",
+    "brochureLibraryUrl": "https://www.mebs.com/resources/downloads/index.html"
+  },
+  {
+    "id": "fujitec",
+    "name": "Fujitec",
+    "website": "https://www.fujitec.com",
+    "brochureLibraryUrl": "https://www.fujitec.com"
+  }
+]
+
+
