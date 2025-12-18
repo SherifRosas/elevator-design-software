@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Lever Pioneer Internal Portal - Secure access to elevator design software for authorized personnel.">
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>Internal Portal Login | Lever Pioneer Elevators</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect fill='%23f59e0b' rx='10' width='100' height='100'/%3E%3Ctext x='50' y='65' font-size='50' text-anchor='middle' fill='white'%3E🔐%3C/text%3E%3C/svg%3E">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="../styles/main.css">
+</head>
+
+<body>
+    <div class="login-page">
+        <div class="login-container">
+            <div class="login-card">
+                <div class="login-header">
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+                        <a href="../index.html" class="logo">
+                            <div class="logo-icon">🏗️</div>
+                            <span>Lever<span class="text-gradient">Pioneer</span></span>
+                        </a>
+                        <button id="langSwitcher" class="btn btn-outline lang-btn" data-i18n="lang-switch"
+                            style="padding: 8px 16px;">English</button>
+                    </div>
+                    <h2 data-i18n="login-title">البوابة الداخلية</h2>
+                    <p data-i18n="login-desc">قم بتسجيل الدخول للوصول إلى أدواتنا الهندسية والتصميمية</p>
+                </div>
+
+                <!-- Error Message -->
+                <div class="login-error" id="loginError">
+                    <span>⚠️</span>
+                    <span id="errorText" data-i18n="login-error">البريد الإلكتروني أو كلمة المرور غير صالحة. يرجى
+                        المحاولة مرة أخرى.</span>
+                </div>
+
+                <form class="login-form" id="loginForm">
+                    <div class="form-group">
+                        <label for="email" data-i18n="label-email">البريد الإلكتروني</label>
+                        <input type="email" id="email" name="email" placeholder="admin@leverpioneer.com"
+                            autocomplete="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password" data-i18n="label-message">الرسالة</label>
+                        <div class="password-toggle">
+                            <input type="password" id="password" name="password" placeholder="••••••••"
+                                autocomplete="current-password" required>
+                            <button type="button" class="toggle-password" aria-label="Toggle password visibility">
+                                👁️
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="remember" id="remember">
+                            <span data-i18n="label-remember">تذكرني</span>
+                        </label>
+                        <a href="#" class="forgot-link" data-i18n="label-forgot">نسيت كلمة المرور؟</a>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large login-btn">
+                        <span data-i18n="btn-login">تسجيل الدخول</span>
+                        <span>→</span>
+                    </button>
+                </form>
+
+                <div class="login-divider" data-i18n="login-divider">أو</div>
+
+                <a href="../index.html" class="back-link">
+                    <span>←</span>
+                    <span data-i18n="back-home">العودة للرئيسية</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Auth Script -->
+    <script type="module" src="../scripts/main.js"></script>
+    <script src="../scripts/auth.js"></script>
+</body>
+
+</html>
